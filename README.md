@@ -29,6 +29,7 @@ project-management-cli/
 ├── data/
 │   └── data.json        # Saved data (sample data included)
 ├── tests/               # pytest tests
+├── screenshots/         # Images used in this README
 ├── requirements.txt     # Dependencies
 ├── pytest.ini
 └── README.md
@@ -101,7 +102,8 @@ python main.py edit-project --title "CLI Tool" --due-date 2027-01-15
 
 Due dates use the format `YYYY-MM-DD`. If something goes wrong (for example, an unknown user or an invalid date), the tool prints a clear `Error: ...` message instead of crashing.
 
-![CLI output](screenshot-cli.png)
+![CLI output](screenshots/screenshot2.png)
+![Passing tests](screenshots/screenshot.png)
 
 ## Data Storage
 
